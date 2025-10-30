@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<head>
+    <link rel="stylesheet" href="exx.css"></link>
+
+</head>
+<body>
+    <div class="back" id="home">
+        <h1 class="head">IMAGE GALLERY</h1>
+        <p class="para">Images and brief information of the historical places</p>
+        <div class="box">
+            <h1 class="box_head">Historical places</h1>
+            <div class="image_box">
+                <h1 class="image_head">Mysuru palace</h1>
+                <img src="https://karnatakatourism.org/wp-content/uploads/2020/06/Mysuru-Palace-banner-1920_1100.jpg" class="image"/>
+                <p class="click">click here for more photos</p>
+                <p class="paratwo">Mysore Palace, located in Karnataka, India, is one of the most magnificent royal residences in the country.
+It was built in 1912 for the Wadiyar dynasty in Indo-Saracenic architectural style.
+The palace is famous for its grand Durbar Hall, intricate carvings, and vibrant illumination at night.
+It attracts millions of tourists every year, especially during the Dussehra festival.
+</p>
+            </div>
+            <div class="image_box">
+                <h1 class="image_head">Taj Mahal</h1>
+                <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz5ANDdFsMeVGN3dWVLuXVbRMUmLi9z-iDgu13iJZK1iNPx4RzjbM5FmJaSqd8UNer1wCFpjEoYOCUX9fcDchoCRp-KjgwGOCeMG1b-h1zkEBbuu7TRVNaeNnlk9n94_jxxso8=w243-h174-n-k-no-nu" class="image"/>
+                <p class="click" onclick="display('sectionimages')">click here for more photos</p>
+                <p class="paratwo">The Taj Mahal, located in Agra, India, was built by Emperor Shah Jahan in memory of his wife Mumtaz Mahal.
+It is made of white marble and is one of the finest examples of Mughal architecture.
+The monument stands on the banks of the Yamuna River and took about 22 years to complete.
+It is recognized as a UNESCO World Heritage Site and one of the Seven Wonders of the World.</p>
+            </div>
+            <div class="image_box">
+                <h1 class="image_head">Red fort</h1>
+                <img src="https://thumbs.dreamstime.com/b/red-fort-delhi-red-fort-historic-fort-unesco-world-heritage-site-delhi-independence-day-prime-minister-hoists-186855570.jpg" class="image"/>
+                <p class="click" onclick="display('sectionimages')">click here for more photos</p>
+                <p class="paratwo">The Red Fort, located in Delhi, was built by Mughal Emperor Shah Jahan in 1648.
+It is made of red sandstone and served as the main residence of Mughal emperors.
+The fort is a symbol of India’s rich history and architectural brilliance.
+Every year, India’s Independence Day celebrations are held here.
+</p>
+            </div>
+        </div> 
+    </div>
+    <!-- Modal Structure -->
+    <div id="imgModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImg">
+    </div>
+    <script src="javascript.js"></script>
+
+</body>
